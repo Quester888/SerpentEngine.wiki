@@ -1,0 +1,1 @@
+Glyph is a scripting language unique to Serpent. Here, you may find documentation about using it.
