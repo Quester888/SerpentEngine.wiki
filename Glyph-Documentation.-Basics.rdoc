@@ -1,0 +1,3 @@
+To connect an object use the below line:
+
+(({gly.connect(path/to/object) = name}))
