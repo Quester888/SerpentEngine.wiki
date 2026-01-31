@@ -1,3 +1,7 @@
-To connect an object use the below line:
+To define a level use the below line:
 
-`objectref = glyph.workspace:connect(objectpath/objectname)`
+`scene.connect:lvl1` Replace lvl1 with your level name (NO SPACES OR SPECIAL characters)
+examples:
+`scene.connect:dungeon`
+`scene.connect:river`
+`scene.connect:cave`
